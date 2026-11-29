@@ -58,3 +58,4 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(
 .gallery.big figcaption{text-align:center;margin-top:10px}
 .case.wide{max-width:1000px}
 .case.wide p,.case.wide .list,.case.wide .lede{max-width:760px}
+.case figcaption{text-align:center}
