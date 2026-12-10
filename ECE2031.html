@@ -15,7 +15,7 @@
     <li>A shared 10 kHz clock produces a 20 ms PWM period. Four independent four-phase state machines run the legs, with the back pair offset by one phase from the front pair so the crab moves forward.</li>
     <li>A hardware safety clamp limits every pulse to 0.6 to 2.4 ms. No value SCOMP writes can drive a servo into a stall.</li>
   </ul>
-  <figure><div class="shot"><img src="Servo_FSM_Table.jpg" alt="block diagram of the HSPG peripheral" onerror="this.replaceWith(document.createTextNode('Add images/hspg-block-diagram.png: block diagram of the HSPG peripheral'))"></div><figcaption>Finite State Machine Table</figcaption></figure>
+  <figure><div class="shot"><img src="Servo_FSM_Table1.jpg" alt="block diagram of the HSPG peripheral" onerror="this.replaceWith(document.createTextNode('Add images/hspg-block-diagram.png: block diagram of the HSPG peripheral'))"></div><figcaption>Finite State Machine Table</figcaption></figure>
   <h2>Key design decision</h2>
   <p class="muted">We started with a single shared register and one state machine, then split it into four mode registers with four state machines. That made each leg individually controllable and kept the SCOMP code short: updating all four legs takes four OUT instructions and no extra state. It was the biggest change of the project and took most of the final week, but it makes backward walking and turning straightforward additions.</p>
   <h2>My contribution</h2>
